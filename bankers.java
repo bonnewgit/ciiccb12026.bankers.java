@@ -1,7 +1,7 @@
 import java.util.ArrayList;
 import java.util.List;
 
-public class Users {
+public class bankers {
     int id;
     String mobileNumber;
     int pin;
@@ -10,7 +10,7 @@ public class Users {
     double balance;
 
     // team panda: generate constructors and getters+setters
-    public Users(int id, String mobileNumber, int pin, String name, String address, double balance) {
+    public bankers(int id, String mobileNumber, int pin, String name, String address, double balance) {
         this.id = id;
         this.mobileNumber = mobileNumber;
         this.pin = pin;
@@ -74,7 +74,7 @@ public class Users {
 // pata team : generate login
 class Login {
 
-    public static boolean isValidUser(String mobileNumber, int pin, ArrayList<Users> usersList) {
+    public static boolean isValidUser(String mobileNumber, int pin, ArrayList<bankers> usersList) {
         boolean isValid = usersList.stream()
                 .anyMatch(user -> user.getMobileNumber().equals(mobileNumber) && user.getPin() == pin);
         return isValid;
